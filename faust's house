@@ -1,0 +1,133 @@
+{
+  "PlayerData": [],
+  "ClubData": [
+    {
+      "ID": 1,
+      "Name": "Palmeiras",
+      "ShortName": "PAL",
+      "ImageURL": "https://example.com/palmeiras.png",
+      "annual_budget": 52000000,
+      "transfer_budget": 52000000,
+      "transfers_in": [
+        {"player": "Paulinho", "from": "Atlético MG", "fee": 9000000},
+        {"player": "Ramon Sosa", "from": "Nottingham Forest", "fee": 3000000},
+        {"player": "Khellven", "from": "CSKA Moscow", "fee": 4500000},
+        {"player": "Vitor Roque", "from": "Barcelona", "fee": 18000000}
+      ]
+    },
+    {
+      "ID": 2,
+      "Name": "Flamengo",
+      "ShortName": "FLA",
+      "ImageURL": "https://example.com/flamengo.png",
+      "annual_budget": 52000000,
+      "transfer_budget": 48000000,
+      "transfers_in": [
+        {"player": "Gabigol", "from": "Cruzeiro", "fee": 9000000}
+      ]
+    },
+    {
+      "ID": 3,
+      "Name": "Atlético MG",
+      "ShortName": "CAM",
+      "ImageURL": "https://example.com/atleticomg.png",
+      "annual_budget": 48000000,
+      "transfer_budget": 45000000,
+      "transfers_in": []
+    },
+    {
+      "ID": 10,
+      "Name": "Liverpool",
+      "ShortName": "LIV",
+      "ImageURL": "https://example.com/liverpool.png",
+      "annual_budget": 250000000,
+      "transfer_budget": 200000000,
+      "transfers_in": [
+        {"player": "Florian Wirtz", "from": "Bayer Leverkusen", "fee": 125000000},
+        {"player": "Hugo Ekitiké", "from": "Eintracht Frankfurt", "fee": 91000000}
+      ]
+    },
+    {
+      "ID": 11,
+      "Name": "Manchester United",
+      "ShortName": "MUN",
+      "ImageURL": "https://example.com/manutd.png",
+      "annual_budget": 260000000,
+      "transfer_budget": 240000000,
+      "transfers_in": [
+        {"player": "Benjamin Šeško", "from": "RB Leipzig", "fee": 85000000},
+        {"player": "Matheus Cunha", "from": "Wolverhampton", "fee": 74200000},
+        {"player": "Bryan Mbeumo", "from": "Brentford", "fee": 75000000}
+      ]
+    },
+    {
+      "ID": 20,
+      "Name": "Real Madrid",
+      "ShortName": "RMD",
+      "ImageURL": "https://example.com/realmadrid.png",
+      "annual_budget": 260000000,
+      "transfer_budget": 230000000,
+      "transfers_in": [
+        {"player": "Kylian Mbappé", "from": "PSG", "fee": 180000000}
+      ]
+    },
+    {
+      "ID": 21,
+      "Name": "Barcelona",
+      "ShortName": "BAR",
+      "ImageURL": "https://example.com/barcelona.png",
+      "annual_budget": 240000000,
+      "transfer_budget": 200000000,
+      "transfers_in": [
+        {"player": "Vitor Roque", "from": "Palmeiras", "fee": 18000000}
+      ]
+    },
+    {
+      "ID": 30,
+      "Name": "Napoli",
+      "ShortName": "NAP",
+      "ImageURL": "https://example.com/napoli.png",
+      "annual_budget": 180000000,
+      "transfer_budget": 140000000,
+      "transfers_in": [
+        {"player": "Kevin De Bruyne", "from": "Manchester City", "fee": 0}
+      ]
+    },
+    {
+      "ID": 31,
+      "Name": "AC Milan",
+      "ShortName": "MIL",
+      "ImageURL": "https://example.com/milan.png",
+      "annual_budget": 160000000,
+      "transfer_budget": 130000000,
+      "transfers_in": [
+        {"player": "Luka Modric", "from": "Real Madrid", "fee": 0}
+      ]
+    },
+    {
+      "ID": 40,
+      "Name": "Al Nassr",
+      "ShortName": "NAS",
+      "ImageURL": "https://example.com/alnassr.png",
+      "annual_budget": 150000000,
+      "transfer_budget": 120000000,
+      "transfers_in": [
+        {"player": "Gabriel Jesus", "from": "Arsenal", "fee": 55000000}
+      ]
+    },
+    {
+      "ID": 41,
+      "Name": "Al Hilal",
+      "ShortName": "HIL",
+      "ImageURL": "https://example.com/alhilal.png",
+      "annual_budget": 140000000,
+      "transfer_budget": 110000000,
+      "transfers_in": [
+        {"player": "Neymar", "from": "PSG", "fee": 80000000}
+      ]
+    }
+  ],
+  "LeagueData": [],
+  "CupData": [],
+  "StadiumData": []
+}
